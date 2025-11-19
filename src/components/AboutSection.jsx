@@ -1,0 +1,106 @@
+import { Briefcase, Code, User } from "lucide-react";
+
+export const AboutSection = () => {
+    return (
+        <section id="about" className="py-24 px-24 relative">
+            <div className="container mx-auto max-w-5xl">
+
+                <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
+                    About <span className="text-primary">ME</span>
+                </h2>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+                    {/* LEFT SIDE */}
+                    <div className="space-y-6 text-left">
+                        <h3 className="text-2xl font-semibold">
+                            Passionate Web Developer & Tech Creator
+                        </h3>
+
+                        <p className="text-muted-foreground">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis voluptate eos,
+                            consectetur dignissimos ducimus facere aliquam temporibus dicta dolores provident sed
+                            esse id enim cumque sint beatae earum nam ea molestiae illum et delectus tenetur veritatis!
+                            Culpa officiis voluptates soluta voluptate corporis eius sint ea impedit labore,
+                            repudiandae consequuntur nisi.
+                        </p>
+
+                        <p className="text-muted-foreground">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel iusto dolore fugit minus alias,
+                            id facilis nesciunt ipsa facere, possimus delectus. Amet nemo hic neque rem ex tenetur quaerat
+                            maxime suscipit omnis vel ipsum cupiditate, consequuntur assumenda quisquam harum, doloremque
+                            repudiandae nisi eaque excepturi totam voluptatem tempora repellat!
+                        </p>
+
+                        <div className="flex flex-col sm:flex-row gap-4 pt-4">
+                            <a href="#contact" className="cosmic-button">
+                                Get in Touch
+                            </a>
+
+                            <a 
+                                href="#contact"
+                                className="px-6 py-2 rounded-full border border-primary text-primary 
+                                hover:bg-primary/10 transition-colors duration-300"
+                            >
+                                Download CV
+                            </a>
+                        </div>
+                    </div>
+
+                    {/* RIGHT SIDE CARDS */}
+                    <div className="grid grid-cols-1 gap-6">
+
+                        {/* Web Development */}
+                        <div className="gradient-border p-6 card-hover">
+                            <div className="flex items-start gap-4">
+                                <div className="p-3 rounded-full bg-primary/10 flex items-center justify-center">
+                                    <Code className="h-6 w-6 text-primary" />
+                                </div>
+
+                                <div className="text-left">
+                                    <h4 className="font-semibold text-lg">Web Development</h4>
+                                    <p className="text-muted-foreground">
+                                        Creating responsive websites and web applications with modern frameworks
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* UI/UX Design */}
+                        <div className="gradient-border p-6 card-hover">
+                            <div className="flex items-start gap-4">
+                                <div className="p-3 rounded-full bg-primary/10 flex items-center justify-center">
+                                    <User className="h-6 w-6 text-primary" />
+                                </div>
+
+                                <div className="text-left">
+                                    <h4 className="font-semibold text-lg">UI/UX Design</h4>
+                                    <p className="text-muted-foreground">
+                                        Designing intuitive user interfaces and seamless user experiences
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Project Management */}
+                        <div className="gradient-border p-6 card-hover">
+                            <div className="flex items-start gap-4">
+                                <div className="p-3 rounded-full bg-primary/10 flex items-center justify-center">
+                                    <Briefcase className="h-6 w-6 text-primary" />
+                                </div>
+
+                                <div className="text-left">
+                                    <h4 className="font-semibold text-lg">Project Management</h4>
+                                    <p className="text-muted-foreground">
+                                        Leading projects from conception to completion with agile methodologies
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+};

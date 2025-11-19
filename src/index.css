@@ -132,11 +132,13 @@
 }
 
 @utility gradient-border {
-  @apply relative rounded-md;
+  @apply relative rounded-md bg-background;
   background: linear-gradient(to right, hsl(var(--primary)), hsl(var(--card)));
   background-clip: padding-box;
+  background-origin: border-box; /* 🔥 THE IMPORTANT FIX */
   border: 1px solid transparent;
 }
+
 
 @utility cosmic-button {
   @apply px-6 py-2 rounded-full bg-primary text-primary-foreground font-medium
